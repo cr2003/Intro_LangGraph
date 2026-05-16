@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# LangGraph state & checkpoints
+*.pckl
+*.sqlite
+*.sqlite-journal
+langgraph_checkpoints/
+**/__pycache__/
